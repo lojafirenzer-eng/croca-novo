@@ -1,0 +1,570 @@
+[
+  {
+    "node": {
+      "id": "gid://croca/Product/ao-leite",
+      "title": "Crocá Ao Leite — 250 g",
+      "description": "Morango inteiro liofilizado e crocante dentro de uma casquinha generosa de chocolate ao leite. Pacote selado de 250 g com rotulagem completa de ingredientes, tabela nutricional e alergênicos.",
+      "handle": "croca-ao-leite",
+      "productType": "Sabores",
+      "tags": ["sabores", "classico", "ao-leite", "250g"],
+      "priceRange": {
+        "minVariantPrice": { "amount": "35.89", "currencyCode": "BRL" }
+      },
+      "images": {
+        "edges": [
+          { "node": { "url": "/images/croca/sabor-ao-leite.webp", "altText": "Crocá Ao Leite 250 g" } },
+          { "node": { "url": "/images/croca/take-ao-leite.webp", "altText": "Crocá Ao Leite textura" } },
+          { "node": { "url": "/images/croca/pov-corte.webp", "altText": "Morango liofilizado ao meio" } },
+          { "node": { "url": "/images/croca/detalhe-textura.webp", "altText": "Detalhe crocância Crocá" } }
+        ]
+      },
+      "variants": {
+        "edges": [
+          {
+            "node": {
+              "id": "gid://croca/Variant/ao-leite-250g",
+              "title": "Pacote 250 g",
+              "price": { "amount": "35.89", "currencyCode": "BRL" },
+              "compareAtPrice": null,
+              "availableForSale": true,
+              "selectedOptions": [{ "name": "Embalagem", "value": "Pacote 250 g" }],
+              "image": { "url": "/images/croca/sabor-ao-leite.webp", "altText": "Crocá Ao Leite 250 g" }
+            }
+          }
+        ]
+      },
+      "options": [{ "name": "Embalagem", "values": ["Pacote 250 g"] }]
+    }
+  },
+  {
+    "node": {
+      "id": "gid://croca/Product/branco",
+      "title": "Crocá Branco — 250 g",
+      "description": "Morango inteiro liofilizado envolto em casquinha cremosa de chocolate branco. Leve, crocante por dentro e suave por fora. Pacote selado de 250 g.",
+      "handle": "croca-branco",
+      "productType": "Sabores",
+      "tags": ["sabores", "classico", "branco", "250g"],
+      "priceRange": {
+        "minVariantPrice": { "amount": "35.89", "currencyCode": "BRL" }
+      },
+      "images": {
+        "edges": [
+          { "node": { "url": "/images/croca/sabor-branco.webp", "altText": "Crocá Branco 250 g" } },
+          { "node": { "url": "/images/croca/pov-sabores.webp", "altText": "Sabores Crocá" } },
+          { "node": { "url": "/images/croca/pov-corte.webp", "altText": "Morango liofilizado ao meio" } },
+          { "node": { "url": "/images/croca/detalhe-textura.webp", "altText": "Detalhe crocância Crocá" } }
+        ]
+      },
+      "variants": {
+        "edges": [
+          {
+            "node": {
+              "id": "gid://croca/Variant/branco-250g",
+              "title": "Pacote 250 g",
+              "price": { "amount": "35.89", "currencyCode": "BRL" },
+              "compareAtPrice": null,
+              "availableForSale": true,
+              "selectedOptions": [{ "name": "Embalagem", "value": "Pacote 250 g" }],
+              "image": { "url": "/images/croca/sabor-branco.webp", "altText": "Crocá Branco 250 g" }
+            }
+          }
+        ]
+      },
+      "options": [{ "name": "Embalagem", "values": ["Pacote 250 g"] }]
+    }
+  },
+  {
+    "node": {
+      "id": "gid://croca/Product/rubi",
+      "title": "Crocá Rubi — 250 g",
+      "description": "Morango inteiro liofilizado drageado em chocolate rubi de notas frutadas intensas. Uma combinação vibrante que estala na primeira mordida. Pacote selado de 250 g.",
+      "handle": "croca-rubi",
+      "productType": "Sabores",
+      "tags": ["sabores", "frutado", "rubi", "250g"],
+      "priceRange": {
+        "minVariantPrice": { "amount": "35.89", "currencyCode": "BRL" }
+      },
+      "images": {
+        "edges": [
+          { "node": { "url": "/images/croca/sabor-rubi.webp", "altText": "Crocá Rubi 250 g" } },
+          { "node": { "url": "/images/croca/take-rubi.webp", "altText": "Crocá Rubi textura" } },
+          { "node": { "url": "/images/croca/pov-corte.webp", "altText": "Morango liofilizado ao meio" } },
+          { "node": { "url": "/images/croca/detalhe-textura.webp", "altText": "Detalhe crocância Crocá" } }
+        ]
+      },
+      "variants": {
+        "edges": [
+          {
+            "node": {
+              "id": "gid://croca/Variant/rubi-250g",
+              "title": "Pacote 250 g",
+              "price": { "amount": "35.89", "currencyCode": "BRL" },
+              "compareAtPrice": null,
+              "availableForSale": true,
+              "selectedOptions": [{ "name": "Embalagem", "value": "Pacote 250 g" }],
+              "image": { "url": "/images/croca/sabor-rubi.webp", "altText": "Crocá Rubi 250 g" }
+            }
+          }
+        ]
+      },
+      "options": [{ "name": "Embalagem", "values": ["Pacote 250 g"] }]
+    }
+  },
+  {
+    "node": {
+      "id": "gid://croca/Product/limao-siciliano",
+      "title": "Crocá Limão Siciliano — 250 g",
+      "description": "Morango inteiro liofilizado coberto com chocolate cremoso de limão siciliano. Equilíbrio refrescante entre o cítrico aromático e a crocância da fruta. Pacote selado de 250 g.",
+      "handle": "croca-limao-siciliano",
+      "productType": "Sabores",
+      "tags": ["sabores", "frutado", "limao", "250g"],
+      "priceRange": {
+        "minVariantPrice": { "amount": "35.89", "currencyCode": "BRL" }
+      },
+      "images": {
+        "edges": [
+          { "node": { "url": "/images/croca/sabor-limao.webp", "altText": "Crocá Limão Siciliano 250 g" } },
+          { "node": { "url": "/images/croca/take-limao.webp", "altText": "Crocá Limão Siciliano textura" } },
+          { "node": { "url": "/images/croca/pov-sabores.webp", "altText": "Sabores Crocá" } },
+          { "node": { "url": "/images/croca/detalhe-textura.webp", "altText": "Detalhe crocância Crocá" } }
+        ]
+      },
+      "variants": {
+        "edges": [
+          {
+            "node": {
+              "id": "gid://croca/Variant/limao-250g",
+              "title": "Pacote 250 g",
+              "price": { "amount": "35.89", "currencyCode": "BRL" },
+              "compareAtPrice": null,
+              "availableForSale": true,
+              "selectedOptions": [{ "name": "Embalagem", "value": "Pacote 250 g" }],
+              "image": { "url": "/images/croca/sabor-limao.webp", "altText": "Crocá Limão Siciliano 250 g" }
+            }
+          }
+        ]
+      },
+      "options": [{ "name": "Embalagem", "values": ["Pacote 250 g"] }]
+    }
+  },
+  {
+    "node": {
+      "id": "gid://croca/Product/70-cacau",
+      "title": "Crocá 70% Cacau — 250 g",
+      "description": "Morango inteiro liofilizado com casquinha de chocolate 70% cacau. Sabor profundo, elegante e equilibrado com o toque azedinho do morango. Pacote selado de 250 g.",
+      "handle": "croca-70-cacau",
+      "productType": "Sabores",
+      "tags": ["sabores", "intenso", "70-cacau", "250g"],
+      "priceRange": {
+        "minVariantPrice": { "amount": "35.89", "currencyCode": "BRL" }
+      },
+      "images": {
+        "edges": [
+          { "node": { "url": "/images/croca/sabor-70-cacau.webp", "altText": "Crocá 70% Cacau 250 g" } },
+          { "node": { "url": "/images/croca/pov-corte.webp", "altText": "Morango liofilizado ao meio" } },
+          { "node": { "url": "/images/croca/detalhe-textura.webp", "altText": "Detalhe crocância Crocá" } }
+        ]
+      },
+      "variants": {
+        "edges": [
+          {
+            "node": {
+              "id": "gid://croca/Variant/70-cacau-250g",
+              "title": "Pacote 250 g",
+              "price": { "amount": "35.89", "currencyCode": "BRL" },
+              "compareAtPrice": null,
+              "availableForSale": true,
+              "selectedOptions": [{ "name": "Embalagem", "value": "Pacote 250 g" }],
+              "image": { "url": "/images/croca/sabor-70-cacau.webp", "altText": "Crocá 70% Cacau 250 g" }
+            }
+          }
+        ]
+      },
+      "options": [{ "name": "Embalagem", "values": ["Pacote 250 g"] }]
+    }
+  },
+  {
+    "node": {
+      "id": "gid://croca/Product/preto-zero",
+      "title": "Crocá Preto Zero Açúcar & Vegano — 250 g",
+      "description": "Morango inteiro liofilizado e crocante coberto com chocolate escuro zero adição de açúcares e 100% vegano. Pacote selado de 250 g.",
+      "handle": "croca-preto-zero",
+      "productType": "Sabores",
+      "tags": ["sabores", "zero", "vegano", "Zero Açúcar & Vegano", "preto-zero", "250g"],
+      "priceRange": {
+        "minVariantPrice": { "amount": "35.89", "currencyCode": "BRL" }
+      },
+      "images": {
+        "edges": [
+          { "node": { "url": "/images/croca/sabor-preto-zero.webp", "altText": "Crocá Preto Zero Açúcar e Vegano 250 g" } },
+          { "node": { "url": "/images/croca/pov-corte.webp", "altText": "Morango liofilizado ao meio" } },
+          { "node": { "url": "/images/croca/detalhe-textura.webp", "altText": "Detalhe crocância Crocá" } }
+        ]
+      },
+      "variants": {
+        "edges": [
+          {
+            "node": {
+              "id": "gid://croca/Variant/preto-zero-250g",
+              "title": "Pacote 250 g · Zero Açúcar & Vegano",
+              "price": { "amount": "35.89", "currencyCode": "BRL" },
+              "compareAtPrice": null,
+              "availableForSale": true,
+              "selectedOptions": [{ "name": "Embalagem", "value": "Pacote 250 g" }],
+              "image": { "url": "/images/croca/sabor-preto-zero.webp", "altText": "Crocá Preto Zero Açúcar e Vegano 250 g" }
+            }
+          }
+        ]
+      },
+      "options": [{ "name": "Embalagem", "values": ["Pacote 250 g"] }]
+    }
+  },
+  {
+    "node": {
+      "id": "gid://croca/Product/branco-zero",
+      "title": "Crocá Branco Zero Açúcar & Vegano — 250 g",
+      "description": "Morango inteiro liofilizado e crocante coberto com chocolate branco zero adição de açúcares e 100% vegano. Pacote selado de 250 g.",
+      "handle": "croca-branco-zero",
+      "productType": "Sabores",
+      "tags": ["sabores", "zero", "vegano", "Zero Açúcar & Vegano", "branco-zero", "250g"],
+      "priceRange": {
+        "minVariantPrice": { "amount": "35.89", "currencyCode": "BRL" }
+      },
+      "images": {
+        "edges": [
+          { "node": { "url": "/images/croca/sabor-branco-zero.webp", "altText": "Crocá Branco Zero Açúcar e Vegano 250 g" } },
+          { "node": { "url": "/images/croca/pov-sabores.webp", "altText": "Sabores Crocá" } },
+          { "node": { "url": "/images/croca/detalhe-textura.webp", "altText": "Detalhe crocância Crocá" } }
+        ]
+      },
+      "variants": {
+        "edges": [
+          {
+            "node": {
+              "id": "gid://croca/Variant/branco-zero-250g",
+              "title": "Pacote 250 g · Zero Açúcar & Vegano",
+              "price": { "amount": "35.89", "currencyCode": "BRL" },
+              "compareAtPrice": null,
+              "availableForSale": true,
+              "selectedOptions": [{ "name": "Embalagem", "value": "Pacote 250 g" }],
+              "image": { "url": "/images/croca/sabor-branco-zero.webp", "altText": "Crocá Branco Zero Açúcar e Vegano 250 g" }
+            }
+          }
+        ]
+      },
+      "options": [{ "name": "Embalagem", "values": ["Pacote 250 g"] }]
+    }
+  },
+  {
+    "node": {
+      "id": "gid://croca/Product/kit-dupla-classica",
+      "title": "Dupla Clássica (2 × 250 g)",
+      "description": "Ao Leite + Branco · 5% OFF real sobre R$ 35,89/pacote (R$ 34,10/pacote). Contém 2 pacotes selados de 250 g com Correios Grátis para todo o Brasil.",
+      "handle": "kit-dupla-classica",
+      "productType": "Kits",
+      "tags": ["kits", "dupla", "5-off"],
+      "priceRange": {
+        "minVariantPrice": { "amount": "68.19", "currencyCode": "BRL" }
+      },
+      "compareAtPriceRange": {
+        "minVariantPrice": { "amount": "71.78", "currencyCode": "BRL" }
+      },
+      "images": {
+        "edges": [
+          { "node": { "url": "/images/croca/sabor-ao-leite.webp", "altText": "Kit Dupla Clássica Crocá" } },
+          { "node": { "url": "/images/croca/sabor-branco.webp", "altText": "Crocá Branco 250 g" } },
+          { "node": { "url": "/images/croca/pov-sabores.webp", "altText": "Sabores Crocá" } }
+        ]
+      },
+      "variants": {
+        "edges": [
+          {
+            "node": {
+              "id": "gid://croca/Variant/kit-dupla-classica",
+              "title": "Ao Leite + Branco (2 × 250 g)",
+              "price": { "amount": "68.19", "currencyCode": "BRL" },
+              "compareAtPrice": { "amount": "71.78", "currencyCode": "BRL" },
+              "availableForSale": true,
+              "selectedOptions": [{ "name": "Kit", "value": "Ao Leite + Branco (2 × 250 g)" }],
+              "image": { "url": "/images/croca/sabor-ao-leite.webp", "altText": "Kit Dupla Clássica Crocá" }
+            }
+          }
+        ]
+      },
+      "options": [{ "name": "Kit", "values": ["Ao Leite + Branco (2 × 250 g)"] }]
+    }
+  },
+  {
+    "node": {
+      "id": "gid://croca/Product/kit-dupla-frutada",
+      "title": "Dupla Frutada (2 × 250 g)",
+      "description": "Rubi + Limão Siciliano · 5% OFF real sobre R$ 35,89/pacote (R$ 34,10/pacote). Contém 2 pacotes selados de 250 g com Correios Grátis para todo o Brasil.",
+      "handle": "kit-dupla-frutada",
+      "productType": "Kits",
+      "tags": ["kits", "dupla", "5-off"],
+      "priceRange": {
+        "minVariantPrice": { "amount": "68.19", "currencyCode": "BRL" }
+      },
+      "compareAtPriceRange": {
+        "minVariantPrice": { "amount": "71.78", "currencyCode": "BRL" }
+      },
+      "images": {
+        "edges": [
+          { "node": { "url": "/images/croca/sabor-rubi.webp", "altText": "Kit Dupla Frutada Crocá" } },
+          { "node": { "url": "/images/croca/sabor-limao.webp", "altText": "Crocá Limão Siciliano 250 g" } },
+          { "node": { "url": "/images/croca/pov-sabores.webp", "altText": "Sabores Crocá" } }
+        ]
+      },
+      "variants": {
+        "edges": [
+          {
+            "node": {
+              "id": "gid://croca/Variant/kit-dupla-frutada",
+              "title": "Rubi + Limão Siciliano (2 × 250 g)",
+              "price": { "amount": "68.19", "currencyCode": "BRL" },
+              "compareAtPrice": { "amount": "71.78", "currencyCode": "BRL" },
+              "availableForSale": true,
+              "selectedOptions": [{ "name": "Kit", "value": "Rubi + Limão Siciliano (2 × 250 g)" }],
+              "image": { "url": "/images/croca/sabor-rubi.webp", "altText": "Kit Dupla Frutada Crocá" }
+            }
+          }
+        ]
+      },
+      "options": [{ "name": "Kit", "values": ["Rubi + Limão Siciliano (2 × 250 g)"] }]
+    }
+  },
+  {
+    "node": {
+      "id": "gid://croca/Product/kit-trio-favoritos",
+      "title": "Trio Favoritos (3 × 250 g)",
+      "description": "Ao Leite + Branco + Rubi · 10% OFF real sobre R$ 35,89/pacote (R$ 32,30/pacote). Contém 3 pacotes selados de 250 g com Correios Grátis.",
+      "handle": "kit-trio-favoritos",
+      "productType": "Kits",
+      "tags": ["kits", "trio", "10-off"],
+      "priceRange": {
+        "minVariantPrice": { "amount": "96.90", "currencyCode": "BRL" }
+      },
+      "compareAtPriceRange": {
+        "minVariantPrice": { "amount": "107.67", "currencyCode": "BRL" }
+      },
+      "images": {
+        "edges": [
+          { "node": { "url": "/images/croca/kit-mix-3-sabores.webp", "altText": "Kit Trio Favoritos Crocá" } },
+          { "node": { "url": "/images/croca/sabor-ao-leite.webp", "altText": "Crocá Ao Leite" } },
+          { "node": { "url": "/images/croca/sabor-branco.webp", "altText": "Crocá Branco" } },
+          { "node": { "url": "/images/croca/sabor-rubi.webp", "altText": "Crocá Rubi" } }
+        ]
+      },
+      "variants": {
+        "edges": [
+          {
+            "node": {
+              "id": "gid://croca/Variant/kit-trio-favoritos",
+              "title": "Ao Leite + Branco + Rubi (3 × 250 g)",
+              "price": { "amount": "96.90", "currencyCode": "BRL" },
+              "compareAtPrice": { "amount": "107.67", "currencyCode": "BRL" },
+              "availableForSale": true,
+              "selectedOptions": [{ "name": "Kit", "value": "Ao Leite + Branco + Rubi (3 × 250 g)" }],
+              "image": { "url": "/images/croca/kit-mix-3-sabores.webp", "altText": "Kit Trio Favoritos Crocá" }
+            }
+          }
+        ]
+      },
+      "options": [{ "name": "Kit", "values": ["Ao Leite + Branco + Rubi (3 × 250 g)"] }]
+    }
+  },
+  {
+    "node": {
+      "id": "gid://croca/Product/kit-trio-intenso-zero",
+      "title": "Trio Intenso & Zero (3 × 250 g)",
+      "description": "70% Cacau + Preto Zero + Branco Zero · 10% OFF real sobre R$ 35,89/pacote (R$ 32,30/pacote). Contém 3 pacotes selados de 250 g com Correios Grátis.",
+      "handle": "kit-trio-intenso-zero",
+      "productType": "Kits",
+      "tags": ["kits", "trio", "zero", "10-off"],
+      "priceRange": {
+        "minVariantPrice": { "amount": "96.90", "currencyCode": "BRL" }
+      },
+      "compareAtPriceRange": {
+        "minVariantPrice": { "amount": "107.67", "currencyCode": "BRL" }
+      },
+      "images": {
+        "edges": [
+          { "node": { "url": "/images/croca/sabor-70-cacau.webp", "altText": "Kit Trio Intenso e Zero Crocá" } },
+          { "node": { "url": "/images/croca/sabor-preto-zero.webp", "altText": "Crocá Preto Zero" } },
+          { "node": { "url": "/images/croca/sabor-branco-zero.webp", "altText": "Crocá Branco Zero" } }
+        ]
+      },
+      "variants": {
+        "edges": [
+          {
+            "node": {
+              "id": "gid://croca/Variant/kit-trio-intenso-zero",
+              "title": "70% Cacau + Preto Zero + Branco Zero (3 × 250 g)",
+              "price": { "amount": "96.90", "currencyCode": "BRL" },
+              "compareAtPrice": { "amount": "107.67", "currencyCode": "BRL" },
+              "availableForSale": true,
+              "selectedOptions": [{ "name": "Kit", "value": "70% Cacau + Preto Zero + Branco Zero (3 × 250 g)" }],
+              "image": { "url": "/images/croca/sabor-70-cacau.webp", "altText": "Kit Trio Intenso e Zero Crocá" }
+            }
+          }
+        ]
+      },
+      "options": [{ "name": "Kit", "values": ["70% Cacau + Preto Zero + Branco Zero (3 × 250 g)"] }]
+    }
+  },
+  {
+    "node": {
+      "id": "gid://croca/Product/kit-presente",
+      "title": "Kit Presente (3 × 250 g)",
+      "description": "Rubi + Branco + Limão Siciliano · 10% OFF real sobre R$ 35,89/pacote (R$ 32,30/pacote). Contém 3 pacotes selados de 250 g com Correios Grátis.",
+      "handle": "kit-presente",
+      "productType": "Kits",
+      "tags": ["kits", "trio", "presente", "10-off"],
+      "priceRange": {
+        "minVariantPrice": { "amount": "96.90", "currencyCode": "BRL" }
+      },
+      "compareAtPriceRange": {
+        "minVariantPrice": { "amount": "107.67", "currencyCode": "BRL" }
+      },
+      "images": {
+        "edges": [
+          { "node": { "url": "/images/croca/pov-sabores.webp", "altText": "Kit Presente Crocá" } },
+          { "node": { "url": "/images/croca/sabor-rubi.webp", "altText": "Crocá Rubi" } },
+          { "node": { "url": "/images/croca/sabor-branco.webp", "altText": "Crocá Branco" } },
+          { "node": { "url": "/images/croca/sabor-limao.webp", "altText": "Crocá Limão Siciliano" } }
+        ]
+      },
+      "variants": {
+        "edges": [
+          {
+            "node": {
+              "id": "gid://croca/Variant/kit-presente",
+              "title": "Rubi + Branco + Limão Siciliano (3 × 250 g)",
+              "price": { "amount": "96.90", "currencyCode": "BRL" },
+              "compareAtPrice": { "amount": "107.67", "currencyCode": "BRL" },
+              "availableForSale": true,
+              "selectedOptions": [{ "name": "Kit", "value": "Rubi + Branco + Limão Siciliano (3 × 250 g)" }],
+              "image": { "url": "/images/croca/pov-sabores.webp", "altText": "Kit Presente Crocá" }
+            }
+          }
+        ]
+      },
+      "options": [{ "name": "Kit", "values": ["Rubi + Branco + Limão Siciliano (3 × 250 g)"] }]
+    }
+  },
+  {
+    "node": {
+      "id": "gid://croca/Product/kit-degustacao-7",
+      "title": "Degustação 7 Sabores (7 × 250 g)",
+      "description": "1 pacote de cada um dos 7 sabores oficiais · 20% OFF real sobre R$ 35,89/pacote (R$ 28,71/pacote). Contém 7 pacotes selados de 250 g (1,75 kg) com Correios Grátis.",
+      "handle": "kit-degustacao-7-sabores",
+      "productType": "Kits",
+      "tags": ["kits", "degustacao", "20-off"],
+      "priceRange": {
+        "minVariantPrice": { "amount": "200.98", "currencyCode": "BRL" }
+      },
+      "compareAtPriceRange": {
+        "minVariantPrice": { "amount": "251.23", "currencyCode": "BRL" }
+      },
+      "images": {
+        "edges": [
+          { "node": { "url": "/images/croca/hero-7-sabores.webp", "altText": "Kit Degustação 7 Sabores Crocá" } },
+          { "node": { "url": "/images/croca/pov-sabores.webp", "altText": "Sabores Crocá" } },
+          { "node": { "url": "/images/croca/detalhe-textura.webp", "altText": "Crocância Crocá" } }
+        ]
+      },
+      "variants": {
+        "edges": [
+          {
+            "node": {
+              "id": "gid://croca/Variant/kit-degustacao-7",
+              "title": "Todos os 7 Sabores (7 × 250 g)",
+              "price": { "amount": "200.98", "currencyCode": "BRL" },
+              "compareAtPrice": { "amount": "251.23", "currencyCode": "BRL" },
+              "availableForSale": true,
+              "selectedOptions": [{ "name": "Kit", "value": "Todos os 7 Sabores (7 × 250 g)" }],
+              "image": { "url": "/images/croca/hero-7-sabores.webp", "altText": "Kit Degustação 7 Sabores Crocá" }
+            }
+          }
+        ]
+      },
+      "options": [{ "name": "Kit", "values": ["Todos os 7 Sabores (7 × 250 g)"] }]
+    }
+  },
+  {
+    "node": {
+      "id": "gid://croca/Product/kit-leve-3",
+      "title": "Leve 3, você escolhe (3 × 250 g)",
+      "description": "Escolha o sabor de cada um dos 3 pacotes selados de 250 g (pode repetir) com 10% OFF real — R$ 32,30 por pacote.",
+      "handle": "kit-leve-3-voce-escolhe",
+      "productType": "Kits",
+      "tags": ["kits", "personalizavel", "10-off"],
+      "priceRange": {
+        "minVariantPrice": { "amount": "96.90", "currencyCode": "BRL" }
+      },
+      "compareAtPriceRange": {
+        "minVariantPrice": { "amount": "107.67", "currencyCode": "BRL" }
+      },
+      "images": {
+        "edges": [
+          { "node": { "url": "/images/croca/kit-mix-3-sabores.webp", "altText": "Kit Leve 3 Crocá" } },
+          { "node": { "url": "/images/croca/hero-7-sabores.webp", "altText": "7 sabores Crocá" } }
+        ]
+      },
+      "variants": {
+        "edges": [
+          {
+            "node": {
+              "id": "gid://croca/Variant/kit-leve-3",
+              "title": "3 × 250 g (Personalizado)",
+              "price": { "amount": "96.90", "currencyCode": "BRL" },
+              "compareAtPrice": { "amount": "107.67", "currencyCode": "BRL" },
+              "availableForSale": true,
+              "selectedOptions": [{ "name": "Kit", "value": "3 × 250 g (10% OFF)" }],
+              "image": { "url": "/images/croca/kit-mix-3-sabores.webp", "altText": "Kit Leve 3 Crocá" }
+            }
+          }
+        ]
+      },
+      "options": [{ "name": "Kit", "values": ["3 × 250 g (10% OFF)"] }]
+    }
+  },
+  {
+    "node": {
+      "id": "gid://croca/Product/kit-leve-5",
+      "title": "Leve 5, você escolhe (5 × 250 g)",
+      "description": "Escolha o sabor de cada um dos 5 pacotes selados de 250 g (pode repetir) com 15% OFF real — R$ 30,51 por pacote.",
+      "handle": "kit-leve-5-voce-escolhe",
+      "productType": "Kits",
+      "tags": ["kits", "personalizavel", "15-off"],
+      "priceRange": {
+        "minVariantPrice": { "amount": "152.53", "currencyCode": "BRL" }
+      },
+      "compareAtPriceRange": {
+        "minVariantPrice": { "amount": "179.45", "currencyCode": "BRL" }
+      },
+      "images": {
+        "edges": [
+          { "node": { "url": "/images/croca/hero-7-sabores.webp", "altText": "Kit Leve 5 Crocá" } },
+          { "node": { "url": "/images/croca/pov-sabores.webp", "altText": "Sabores Crocá" } }
+        ]
+      },
+      "variants": {
+        "edges": [
+          {
+            "node": {
+              "id": "gid://croca/Variant/kit-leve-5",
+              "title": "5 × 250 g (Personalizado)",
+              "price": { "amount": "152.53", "currencyCode": "BRL" },
+              "compareAtPrice": { "amount": "179.45", "currencyCode": "BRL" },
+              "availableForSale": true,
+              "selectedOptions": [{ "name": "Kit", "value": "5 × 250 g (15% OFF)" }],
+              "image": { "url": "/images/croca/hero-7-sabores.webp", "altText": "Kit Leve 5 Crocá" }
+            }
+          }
+        ]
+      },
+      "options": [{ "name": "Kit", "values": ["5 × 250 g (15% OFF)"] }]
+    }
+  }
+]

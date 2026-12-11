@@ -1,0 +1,6 @@
+{
+  "name": "Crocá",
+  "description": "Crocá — Morango inteiro liofilizado e crocante dentro de uma casquinha de chocolate. 7 sabores oficiais em pacotes selados de 250 g com Correios Grátis para todo o Brasil.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
