@@ -25,8 +25,8 @@ export default function About() {
 
         <div className="rounded-2xl overflow-hidden border border-border bg-white">
           <img
-            src="/images/croca/hero-7-sabores.webp"
-            alt="Linha completa Crocá com 7 sabores em pacotes de 250 g"
+            src="/images/croca/detalhe-textura.webp"
+            alt="Morangos inteiros liofilizados cobertos com chocolate Crocá — produto real por dentro"
             className="w-full h-auto object-cover"
           />
         </div>

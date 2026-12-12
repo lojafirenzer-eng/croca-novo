@@ -8,11 +8,11 @@ interface PromoBannerProps {
 export function PromoBanner({ position, link = '/produtos?type=kits' }: PromoBannerProps) {
   const src =
     position === 'top'
-      ? '/images/croca/hero-7-sabores.webp'
+      ? '/images/croca/detalhe-textura.webp'
       : '/images/croca/pov-sabores.webp';
   const alt =
     position === 'top'
-      ? 'Crocá — 7 sabores em pacotes selados de 250 g'
+      ? 'Crocá — Morangos inteiros liofilizados cobertos com chocolate'
       : 'Crocá — Kits com desconto progressivo até 20% OFF';
 
   return (

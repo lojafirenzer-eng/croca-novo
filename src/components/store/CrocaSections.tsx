@@ -127,15 +127,21 @@ export function CrocaSections() {
               className="group border border-border rounded-2xl overflow-hidden bg-white flex flex-col justify-between transition-shadow hover:shadow-md"
             >
               <div>
-                <Link to={`/produto/${flavor.handle}`} className="block relative aspect-square bg-[#FAF6F2] overflow-hidden">
+                <Link to={`/produto/${flavor.handle}`} className="block relative aspect-square bg-white overflow-hidden">
                   <img
                     src={flavor.image}
-                    alt={flavor.name}
-                    className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                    alt={`${flavor.name} — produto real por dentro`}
+                    className="w-full h-full object-cover transition-opacity duration-300 group-hover:opacity-0"
+                    loading="lazy"
+                  />
+                  <img
+                    src={flavor.packagingImage}
+                    alt={`${flavor.name} — embalagem 250 g`}
+                    className="w-full h-full object-cover absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-300"
                     loading="lazy"
                   />
                   {flavor.badge && (
-                    <span className="absolute top-2.5 left-2.5 bg-emerald-700 text-white text-[10px] font-semibold px-2.5 py-1 rounded-full">
+                    <span className="absolute top-2.5 left-2.5 bg-emerald-700 text-white text-[10px] font-semibold px-2.5 py-1 rounded-full z-10">
                       {flavor.badge}
                     </span>
                   )}
@@ -317,14 +323,20 @@ export function CrocaSections() {
                 className="border border-border rounded-2xl bg-white overflow-hidden flex flex-col justify-between transition-shadow hover:shadow-md"
               >
                 <div>
-                  <Link to={`/produto/${kit.handle}`} className="block relative aspect-[4/3] bg-[#FAF6F2] overflow-hidden">
+                  <Link to={`/produto/${kit.handle}`} className="group/kit block relative aspect-[4/3] bg-white overflow-hidden">
                     <img
                       src={kit.image}
-                      alt={kit.name}
-                      className="w-full h-full object-cover"
+                      alt={`${kit.name} — produto real por dentro`}
+                      className="w-full h-full object-cover transition-opacity duration-300 group-hover/kit:opacity-0"
                       loading="lazy"
                     />
-                    <div className="absolute top-3 left-3 flex items-center gap-1.5">
+                    <img
+                      src={kit.packagingImage}
+                      alt={`${kit.name} — embalagens 250 g`}
+                      className="w-full h-full object-cover absolute inset-0 opacity-0 group-hover/kit:opacity-100 transition-opacity duration-300"
+                      loading="lazy"
+                    />
+                    <div className="absolute top-3 left-3 flex items-center gap-1.5 z-10">
                       <span className="bg-[#B8293D] text-white text-xs font-bold px-2.5 py-1 rounded-full">
                         -{kit.discountPercent}% OFF
                       </span>
@@ -394,8 +406,8 @@ export function CrocaSections() {
                   </p>
                 </div>
                 <img
-                  src="/images/croca/kit-mix-3-sabores.webp"
-                  alt="Leve 3 Crocá"
+                  src="/images/croca/pov-sabores.webp"
+                  alt="Leve 3 Crocá — produto real"
                   className="w-16 h-16 rounded-xl object-cover border border-border shrink-0"
                 />
               </div>
@@ -471,8 +483,8 @@ export function CrocaSections() {
                   </p>
                 </div>
                 <img
-                  src="/images/croca/hero-7-sabores.webp"
-                  alt="Leve 5 Crocá"
+                  src="/images/croca/detalhe-textura.webp"
+                  alt="Leve 5 Crocá — produto real"
                   className="w-16 h-16 rounded-xl object-cover border border-border shrink-0"
                 />
               </div>

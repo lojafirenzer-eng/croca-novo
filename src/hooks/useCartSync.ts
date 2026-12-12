@@ -12,7 +12,10 @@ export function useCartSync() {
   useEffect(() => {
     for (const item of items) {
       const imgUrl = item.product?.node?.images?.edges?.[0]?.node?.url || '';
-      if (imgUrl && !imgUrl.startsWith('/images/croca/')) {
+      const isValidCrocaAsset =
+        imgUrl.startsWith('/images/croca/') ||
+        imgUrl.startsWith('/src/assets/images/produto_');
+      if (imgUrl && !isValidCrocaAsset) {
         removeItem(item.variantId);
       }
     }

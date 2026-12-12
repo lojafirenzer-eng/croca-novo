@@ -12,10 +12,10 @@
       },
       "images": {
         "edges": [
-          { "node": { "url": "/images/croca/sabor-ao-leite.webp", "altText": "Crocá Ao Leite 250 g" } },
-          { "node": { "url": "/images/croca/take-ao-leite.webp", "altText": "Crocá Ao Leite textura" } },
+          { "node": { "url": "/src/assets/images/produto_ao_leite_1797034261068.jpg", "altText": "Morango liofilizado Crocá Ao Leite por dentro" } },
+          { "node": { "url": "/images/croca/sabor-ao-leite.webp", "altText": "Embalagem Crocá Ao Leite 250 g" } },
           { "node": { "url": "/images/croca/pov-corte.webp", "altText": "Morango liofilizado ao meio" } },
-          { "node": { "url": "/images/croca/detalhe-textura.webp", "altText": "Detalhe crocância Crocá" } }
+          { "node": { "url": "/images/croca/take-ao-leite.webp", "altText": "Crocá Ao Leite textura real" } }
         ]
       },
       "variants": {
@@ -28,7 +28,7 @@
               "compareAtPrice": null,
               "availableForSale": true,
               "selectedOptions": [{ "name": "Embalagem", "value": "Pacote 250 g" }],
-              "image": { "url": "/images/croca/sabor-ao-leite.webp", "altText": "Crocá Ao Leite 250 g" }
+              "image": { "url": "/src/assets/images/produto_ao_leite_1797034261068.jpg", "altText": "Crocá Ao Leite 250 g" }
             }
           }
         ]
@@ -49,9 +49,9 @@
       },
       "images": {
         "edges": [
-          { "node": { "url": "/images/croca/sabor-branco.webp", "altText": "Crocá Branco 250 g" } },
-          { "node": { "url": "/images/croca/pov-sabores.webp", "altText": "Sabores Crocá" } },
-          { "node": { "url": "/images/croca/pov-corte.webp", "altText": "Morango liofilizado ao meio" } },
+          { "node": { "url": "/src/assets/images/produto_branco_1797034262606.jpg", "altText": "Morango liofilizado Crocá Branco por dentro" } },
+          { "node": { "url": "/images/croca/sabor-branco.webp", "altText": "Embalagem Crocá Branco 250 g" } },
+          { "node": { "url": "/images/croca/pov-sabores.webp", "altText": "Sabores Crocá na mão" } },
           { "node": { "url": "/images/croca/detalhe-textura.webp", "altText": "Detalhe crocância Crocá" } }
         ]
       },
@@ -65,7 +65,7 @@
               "compareAtPrice": null,
               "availableForSale": true,
               "selectedOptions": [{ "name": "Embalagem", "value": "Pacote 250 g" }],
-              "image": { "url": "/images/croca/sabor-branco.webp", "altText": "Crocá Branco 250 g" }
+              "image": { "url": "/src/assets/images/produto_branco_1797034262606.jpg", "altText": "Crocá Branco 250 g" }
             }
           }
         ]
@@ -86,9 +86,9 @@
       },
       "images": {
         "edges": [
-          { "node": { "url": "/images/croca/sabor-rubi.webp", "altText": "Crocá Rubi 250 g" } },
-          { "node": { "url": "/images/croca/take-rubi.webp", "altText": "Crocá Rubi textura" } },
-          { "node": { "url": "/images/croca/pov-corte.webp", "altText": "Morango liofilizado ao meio" } },
+          { "node": { "url": "/src/assets/images/produto_rubi_1797034262080.jpg", "altText": "Morango liofilizado Crocá Rubi por dentro" } },
+          { "node": { "url": "/images/croca/sabor-rubi.webp", "altText": "Embalagem Crocá Rubi 250 g" } },
+          { "node": { "url": "/images/croca/take-rubi.webp", "altText": "Crocá Rubi textura real" } },
           { "node": { "url": "/images/croca/detalhe-textura.webp", "altText": "Detalhe crocância Crocá" } }
         ]
       },
@@ -102,7 +102,7 @@
               "compareAtPrice": null,
               "availableForSale": true,
               "selectedOptions": [{ "name": "Embalagem", "value": "Pacote 250 g" }],
-              "image": { "url": "/images/croca/sabor-rubi.webp", "altText": "Crocá Rubi 250 g" }
+              "image": { "url": "/src/assets/images/produto_rubi_1797034262080.jpg", "altText": "Crocá Rubi 250 g" }
             }
           }
         ]
@@ -123,10 +123,10 @@
       },
       "images": {
         "edges": [
-          { "node": { "url": "/images/croca/sabor-limao.webp", "altText": "Crocá Limão Siciliano 250 g" } },
-          { "node": { "url": "/images/croca/take-limao.webp", "altText": "Crocá Limão Siciliano textura" } },
-          { "node": { "url": "/images/croca/pov-sabores.webp", "altText": "Sabores Crocá" } },
-          { "node": { "url": "/images/croca/detalhe-textura.webp", "altText": "Detalhe crocância Crocá" } }
+          { "node": { "url": "/src/assets/images/produto_limao_1797034263845.jpg", "altText": "Morango liofilizado Crocá Limão Siciliano por dentro" } },
+          { "node": { "url": "/images/croca/sabor-limao.webp", "altText": "Embalagem Crocá Limão Siciliano 250 g" } },
+          { "node": { "url": "/images/croca/take-limao.webp", "altText": "Crocá Limão Siciliano textura real" } },
+          { "node": { "url": "/images/croca/pov-sabores.webp", "altText": "Sabores Crocá na mão" } }
         ]
       },
       "variants": {
@@ -139,7 +139,7 @@
               "compareAtPrice": null,
               "availableForSale": true,
               "selectedOptions": [{ "name": "Embalagem", "value": "Pacote 250 g" }],
-              "image": { "url": "/images/croca/sabor-limao.webp", "altText": "Crocá Limão Siciliano 250 g" }
+              "image": { "url": "/src/assets/images/produto_limao_1797034263845.jpg", "altText": "Crocá Limão Siciliano 250 g" }
             }
           }
         ]
@@ -160,7 +160,8 @@
       },
       "images": {
         "edges": [
-          { "node": { "url": "/images/croca/sabor-70-cacau.webp", "altText": "Crocá 70% Cacau 250 g" } },
+          { "node": { "url": "/src/assets/images/produto_70_cacau_1797034265321.jpg", "altText": "Morango liofilizado Crocá 70% Cacau por dentro" } },
+          { "node": { "url": "/images/croca/sabor-70-cacau.webp", "altText": "Embalagem Crocá 70% Cacau 250 g" } },
           { "node": { "url": "/images/croca/pov-corte.webp", "altText": "Morango liofilizado ao meio" } },
           { "node": { "url": "/images/croca/detalhe-textura.webp", "altText": "Detalhe crocância Crocá" } }
         ]
@@ -175,7 +176,7 @@
               "compareAtPrice": null,
               "availableForSale": true,
               "selectedOptions": [{ "name": "Embalagem", "value": "Pacote 250 g" }],
-              "image": { "url": "/images/croca/sabor-70-cacau.webp", "altText": "Crocá 70% Cacau 250 g" }
+              "image": { "url": "/src/assets/images/produto_70_cacau_1797034265321.jpg", "altText": "Crocá 70% Cacau 250 g" }
             }
           }
         ]
@@ -196,8 +197,9 @@
       },
       "images": {
         "edges": [
-          { "node": { "url": "/images/croca/sabor-preto-zero.webp", "altText": "Crocá Preto Zero Açúcar e Vegano 250 g" } },
-          { "node": { "url": "/images/croca/pov-corte.webp", "altText": "Morango liofilizado ao meio" } },
+          { "node": { "url": "/images/croca/pov-corte.webp", "altText": "Morango liofilizado Crocá Preto Zero Açúcar por dentro" } },
+          { "node": { "url": "/images/croca/sabor-preto-zero.webp", "altText": "Embalagem Crocá Preto Zero Açúcar e Vegano 250 g" } },
+          { "node": { "url": "/src/assets/images/produto_70_cacau_1797034265321.jpg", "altText": "Chocolate escuro Crocá por dentro" } },
           { "node": { "url": "/images/croca/detalhe-textura.webp", "altText": "Detalhe crocância Crocá" } }
         ]
       },
@@ -211,7 +213,7 @@
               "compareAtPrice": null,
               "availableForSale": true,
               "selectedOptions": [{ "name": "Embalagem", "value": "Pacote 250 g" }],
-              "image": { "url": "/images/croca/sabor-preto-zero.webp", "altText": "Crocá Preto Zero Açúcar e Vegano 250 g" }
+              "image": { "url": "/images/croca/pov-corte.webp", "altText": "Crocá Preto Zero Açúcar e Vegano 250 g" }
             }
           }
         ]
@@ -232,8 +234,9 @@
       },
       "images": {
         "edges": [
-          { "node": { "url": "/images/croca/sabor-branco-zero.webp", "altText": "Crocá Branco Zero Açúcar e Vegano 250 g" } },
-          { "node": { "url": "/images/croca/pov-sabores.webp", "altText": "Sabores Crocá" } },
+          { "node": { "url": "/src/assets/images/produto_branco_zero_1797034264973.jpg", "altText": "Morango liofilizado Crocá Branco Zero Açúcar por dentro" } },
+          { "node": { "url": "/images/croca/sabor-branco-zero.webp", "altText": "Embalagem Crocá Branco Zero Açúcar e Vegano 250 g" } },
+          { "node": { "url": "/images/croca/pov-sabores.webp", "altText": "Sabores Crocá na mão" } },
           { "node": { "url": "/images/croca/detalhe-textura.webp", "altText": "Detalhe crocância Crocá" } }
         ]
       },
@@ -247,7 +250,7 @@
               "compareAtPrice": null,
               "availableForSale": true,
               "selectedOptions": [{ "name": "Embalagem", "value": "Pacote 250 g" }],
-              "image": { "url": "/images/croca/sabor-branco-zero.webp", "altText": "Crocá Branco Zero Açúcar e Vegano 250 g" }
+              "image": { "url": "/src/assets/images/produto_branco_zero_1797034264973.jpg", "altText": "Crocá Branco Zero Açúcar e Vegano 250 g" }
             }
           }
         ]
@@ -271,9 +274,11 @@
       },
       "images": {
         "edges": [
-          { "node": { "url": "/images/croca/sabor-ao-leite.webp", "altText": "Kit Dupla Clássica Crocá" } },
-          { "node": { "url": "/images/croca/sabor-branco.webp", "altText": "Crocá Branco 250 g" } },
-          { "node": { "url": "/images/croca/pov-sabores.webp", "altText": "Sabores Crocá" } }
+          { "node": { "url": "/images/croca/detalhe-textura.webp", "altText": "Morangos liofilizados Ao Leite e Branco por dentro" } },
+          { "node": { "url": "/src/assets/images/produto_ao_leite_1797034261068.jpg", "altText": "Crocá Ao Leite por dentro" } },
+          { "node": { "url": "/src/assets/images/produto_branco_1797034262606.jpg", "altText": "Crocá Branco por dentro" } },
+          { "node": { "url": "/images/croca/sabor-ao-leite.webp", "altText": "Embalagem Crocá Ao Leite" } },
+          { "node": { "url": "/images/croca/sabor-branco.webp", "altText": "Embalagem Crocá Branco" } }
         ]
       },
       "variants": {
@@ -286,7 +291,7 @@
               "compareAtPrice": { "amount": "71.78", "currencyCode": "BRL" },
               "availableForSale": true,
               "selectedOptions": [{ "name": "Kit", "value": "Ao Leite + Branco (2 × 250 g)" }],
-              "image": { "url": "/images/croca/sabor-ao-leite.webp", "altText": "Kit Dupla Clássica Crocá" }
+              "image": { "url": "/images/croca/detalhe-textura.webp", "altText": "Kit Dupla Clássica Crocá" }
             }
           }
         ]
@@ -310,9 +315,11 @@
       },
       "images": {
         "edges": [
-          { "node": { "url": "/images/croca/sabor-rubi.webp", "altText": "Kit Dupla Frutada Crocá" } },
-          { "node": { "url": "/images/croca/sabor-limao.webp", "altText": "Crocá Limão Siciliano 250 g" } },
-          { "node": { "url": "/images/croca/pov-sabores.webp", "altText": "Sabores Crocá" } }
+          { "node": { "url": "/src/assets/images/produto_rubi_1797034262080.jpg", "altText": "Morangos liofilizados Crocá Rubi por dentro" } },
+          { "node": { "url": "/src/assets/images/produto_limao_1797034263845.jpg", "altText": "Morangos liofilizados Crocá Limão Siciliano por dentro" } },
+          { "node": { "url": "/images/croca/pov-sabores.webp", "altText": "Sabores frutados Crocá" } },
+          { "node": { "url": "/images/croca/sabor-rubi.webp", "altText": "Embalagem Crocá Rubi" } },
+          { "node": { "url": "/images/croca/sabor-limao.webp", "altText": "Embalagem Crocá Limão Siciliano" } }
         ]
       },
       "variants": {
@@ -325,7 +332,7 @@
               "compareAtPrice": { "amount": "71.78", "currencyCode": "BRL" },
               "availableForSale": true,
               "selectedOptions": [{ "name": "Kit", "value": "Rubi + Limão Siciliano (2 × 250 g)" }],
-              "image": { "url": "/images/croca/sabor-rubi.webp", "altText": "Kit Dupla Frutada Crocá" }
+              "image": { "url": "/src/assets/images/produto_rubi_1797034262080.jpg", "altText": "Kit Dupla Frutada Crocá" }
             }
           }
         ]
@@ -349,10 +356,11 @@
       },
       "images": {
         "edges": [
-          { "node": { "url": "/images/croca/kit-mix-3-sabores.webp", "altText": "Kit Trio Favoritos Crocá" } },
-          { "node": { "url": "/images/croca/sabor-ao-leite.webp", "altText": "Crocá Ao Leite" } },
-          { "node": { "url": "/images/croca/sabor-branco.webp", "altText": "Crocá Branco" } },
-          { "node": { "url": "/images/croca/sabor-rubi.webp", "altText": "Crocá Rubi" } }
+          { "node": { "url": "/images/croca/detalhe-textura.webp", "altText": "Morangos liofilizados Trio Favoritos Crocá por dentro" } },
+          { "node": { "url": "/images/croca/kit-mix-3-sabores.webp", "altText": "Embalagens Trio Favoritos Crocá" } },
+          { "node": { "url": "/src/assets/images/produto_ao_leite_1797034261068.jpg", "altText": "Crocá Ao Leite" } },
+          { "node": { "url": "/src/assets/images/produto_branco_1797034262606.jpg", "altText": "Crocá Branco" } },
+          { "node": { "url": "/src/assets/images/produto_rubi_1797034262080.jpg", "altText": "Crocá Rubi" } }
         ]
       },
       "variants": {
@@ -365,7 +373,7 @@
               "compareAtPrice": { "amount": "107.67", "currencyCode": "BRL" },
               "availableForSale": true,
               "selectedOptions": [{ "name": "Kit", "value": "Ao Leite + Branco + Rubi (3 × 250 g)" }],
-              "image": { "url": "/images/croca/kit-mix-3-sabores.webp", "altText": "Kit Trio Favoritos Crocá" }
+              "image": { "url": "/images/croca/detalhe-textura.webp", "altText": "Kit Trio Favoritos Crocá" }
             }
           }
         ]
@@ -389,9 +397,12 @@
       },
       "images": {
         "edges": [
-          { "node": { "url": "/images/croca/sabor-70-cacau.webp", "altText": "Kit Trio Intenso e Zero Crocá" } },
-          { "node": { "url": "/images/croca/sabor-preto-zero.webp", "altText": "Crocá Preto Zero" } },
-          { "node": { "url": "/images/croca/sabor-branco-zero.webp", "altText": "Crocá Branco Zero" } }
+          { "node": { "url": "/src/assets/images/produto_70_cacau_1797034265321.jpg", "altText": "Morangos liofilizados 70% Cacau e Zero por dentro" } },
+          { "node": { "url": "/src/assets/images/produto_branco_zero_1797034264973.jpg", "altText": "Crocá Branco Zero por dentro" } },
+          { "node": { "url": "/images/croca/pov-corte.webp", "altText": "Morango liofilizado com chocolate escuro ao meio" } },
+          { "node": { "url": "/images/croca/sabor-70-cacau.webp", "altText": "Embalagem 70% Cacau" } },
+          { "node": { "url": "/images/croca/sabor-preto-zero.webp", "altText": "Embalagem Preto Zero" } },
+          { "node": { "url": "/images/croca/sabor-branco-zero.webp", "altText": "Embalagem Branco Zero" } }
         ]
       },
       "variants": {
@@ -404,7 +415,7 @@
               "compareAtPrice": { "amount": "107.67", "currencyCode": "BRL" },
               "availableForSale": true,
               "selectedOptions": [{ "name": "Kit", "value": "70% Cacau + Preto Zero + Branco Zero (3 × 250 g)" }],
-              "image": { "url": "/images/croca/sabor-70-cacau.webp", "altText": "Kit Trio Intenso e Zero Crocá" }
+              "image": { "url": "/src/assets/images/produto_70_cacau_1797034265321.jpg", "altText": "Kit Trio Intenso e Zero Crocá" }
             }
           }
         ]
@@ -428,10 +439,12 @@
       },
       "images": {
         "edges": [
-          { "node": { "url": "/images/croca/pov-sabores.webp", "altText": "Kit Presente Crocá" } },
-          { "node": { "url": "/images/croca/sabor-rubi.webp", "altText": "Crocá Rubi" } },
-          { "node": { "url": "/images/croca/sabor-branco.webp", "altText": "Crocá Branco" } },
-          { "node": { "url": "/images/croca/sabor-limao.webp", "altText": "Crocá Limão Siciliano" } }
+          { "node": { "url": "/images/croca/pov-sabores.webp", "altText": "Kit Presente Crocá — morangos liofilizados reais" } },
+          { "node": { "url": "/src/assets/images/produto_rubi_1797034262080.jpg", "altText": "Crocá Rubi por dentro" } },
+          { "node": { "url": "/src/assets/images/produto_limao_1797034263845.jpg", "altText": "Crocá Limão Siciliano por dentro" } },
+          { "node": { "url": "/images/croca/sabor-rubi.webp", "altText": "Embalagem Crocá Rubi" } },
+          { "node": { "url": "/images/croca/sabor-branco.webp", "altText": "Embalagem Crocá Branco" } },
+          { "node": { "url": "/images/croca/sabor-limao.webp", "altText": "Embalagem Crocá Limão Siciliano" } }
         ]
       },
       "variants": {
@@ -468,9 +481,10 @@
       },
       "images": {
         "edges": [
-          { "node": { "url": "/images/croca/hero-7-sabores.webp", "altText": "Kit Degustação 7 Sabores Crocá" } },
-          { "node": { "url": "/images/croca/pov-sabores.webp", "altText": "Sabores Crocá" } },
-          { "node": { "url": "/images/croca/detalhe-textura.webp", "altText": "Crocância Crocá" } }
+          { "node": { "url": "/images/croca/detalhe-textura.webp", "altText": "Degustação 7 Sabores Crocá — morangos liofilizados reais" } },
+          { "node": { "url": "/images/croca/hero-7-sabores.webp", "altText": "Embalagens Kit Degustação 7 Sabores Crocá" } },
+          { "node": { "url": "/images/croca/pov-sabores.webp", "altText": "Sabores Crocá na mão" } },
+          { "node": { "url": "/images/croca/pov-corte.webp", "altText": "Morango liofilizado ao meio" } }
         ]
       },
       "variants": {
@@ -483,7 +497,7 @@
               "compareAtPrice": { "amount": "251.23", "currencyCode": "BRL" },
               "availableForSale": true,
               "selectedOptions": [{ "name": "Kit", "value": "Todos os 7 Sabores (7 × 250 g)" }],
-              "image": { "url": "/images/croca/hero-7-sabores.webp", "altText": "Kit Degustação 7 Sabores Crocá" }
+              "image": { "url": "/images/croca/detalhe-textura.webp", "altText": "Kit Degustação 7 Sabores Crocá" }
             }
           }
         ]
@@ -507,8 +521,9 @@
       },
       "images": {
         "edges": [
-          { "node": { "url": "/images/croca/kit-mix-3-sabores.webp", "altText": "Kit Leve 3 Crocá" } },
-          { "node": { "url": "/images/croca/hero-7-sabores.webp", "altText": "7 sabores Crocá" } }
+          { "node": { "url": "/images/croca/pov-sabores.webp", "altText": "Kit Leve 3 Crocá — produto real por dentro" } },
+          { "node": { "url": "/images/croca/kit-mix-3-sabores.webp", "altText": "Embalagens Kit Leve 3 Crocá" } },
+          { "node": { "url": "/images/croca/detalhe-textura.webp", "altText": "Textura morangos Crocá" } }
         ]
       },
       "variants": {
@@ -521,7 +536,7 @@
               "compareAtPrice": { "amount": "107.67", "currencyCode": "BRL" },
               "availableForSale": true,
               "selectedOptions": [{ "name": "Kit", "value": "3 × 250 g (10% OFF)" }],
-              "image": { "url": "/images/croca/kit-mix-3-sabores.webp", "altText": "Kit Leve 3 Crocá" }
+              "image": { "url": "/images/croca/pov-sabores.webp", "altText": "Kit Leve 3 Crocá" }
             }
           }
         ]
@@ -545,8 +560,9 @@
       },
       "images": {
         "edges": [
-          { "node": { "url": "/images/croca/hero-7-sabores.webp", "altText": "Kit Leve 5 Crocá" } },
-          { "node": { "url": "/images/croca/pov-sabores.webp", "altText": "Sabores Crocá" } }
+          { "node": { "url": "/images/croca/detalhe-textura.webp", "altText": "Kit Leve 5 Crocá — produto real por dentro" } },
+          { "node": { "url": "/images/croca/hero-7-sabores.webp", "altText": "Embalagens 7 sabores Crocá" } },
+          { "node": { "url": "/images/croca/pov-sabores.webp", "altText": "Sabores Crocá na mão" } }
         ]
       },
       "variants": {
@@ -559,7 +575,7 @@
               "compareAtPrice": { "amount": "179.45", "currencyCode": "BRL" },
               "availableForSale": true,
               "selectedOptions": [{ "name": "Kit", "value": "5 × 250 g (15% OFF)" }],
-              "image": { "url": "/images/croca/hero-7-sabores.webp", "altText": "Kit Leve 5 Crocá" }
+              "image": { "url": "/images/croca/detalhe-textura.webp", "altText": "Kit Leve 5 Crocá" }
             }
           }
         ]

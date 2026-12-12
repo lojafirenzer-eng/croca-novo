@@ -14,13 +14,13 @@ interface MiniBannersProps {
 const defaultBanners: MiniBanner[] = [
   {
     id: '1',
-    imageUrl: '/images/croca/hero-7-sabores.webp',
-    altText: '7 Sabores Oficiais Crocá — 250 g',
+    imageUrl: '/images/croca/detalhe-textura.webp',
+    altText: '7 Sabores Oficiais Crocá — morangos liofilizados reais',
     link: '/produtos?type=sabores',
   },
   {
     id: '2',
-    imageUrl: '/images/croca/kit-mix-3-sabores.webp',
+    imageUrl: '/images/croca/pov-sabores.webp',
     altText: 'Kits Crocá com até 20% OFF',
     link: '/produtos?type=kits',
   },

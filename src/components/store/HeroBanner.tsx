@@ -8,15 +8,26 @@ import { toast } from 'sonner';
 
 export function HeroBanner() {
   const [selectedFlavorIdx, setSelectedFlavorIdx] = useState<number | null>(null);
+  const [showPackaging, setShowPackaging] = useState(false);
   const [quantity, setQuantity] = useState(1);
   const { addItem, setOpen } = useCartStore();
 
   const activeFlavor =
     selectedFlavorIdx !== null ? CROCA_FLAVORS[selectedFlavorIdx] : CROCA_FLAVORS[0];
+
   const heroImage =
     selectedFlavorIdx !== null
-      ? CROCA_FLAVORS[selectedFlavorIdx].image
-      : '/images/croca/hero-7-sabores.webp';
+      ? showPackaging
+        ? activeFlavor.packagingImage
+        : activeFlavor.image
+      : showPackaging
+        ? '/images/croca/hero-7-sabores.webp'
+        : '/images/croca/detalhe-textura.webp';
+
+  const handleSelectFlavor = (idx: number) => {
+    setSelectedFlavorIdx(idx);
+    setShowPackaging(false);
+  };
 
   const handleQuickBuy = async () => {
     const productNode = await fetchProductByHandle(activeFlavor.handle);
@@ -40,36 +51,59 @@ export function HeroBanner() {
     <section className="w-full bg-[#FAF6F2] border-b border-border">
       <div className="max-w-7xl mx-auto px-4 md:px-10 py-8 md:py-14">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
-          {/* Official Crocá Hero Image */}
-          <div className="lg:col-span-6 order-1">
+          {/* Real Product First + Packaging Toggle */}
+          <div className="lg:col-span-6 order-1 space-y-3">
             <div className="relative bg-white rounded-2xl overflow-hidden border border-border/70 shadow-sm aspect-square">
               <img
                 src={heroImage}
                 alt={
                   selectedFlavorIdx !== null
-                    ? activeFlavor.name
-                    : 'Linha completa Crocá com os 7 sabores em pacotes de 250 g'
+                    ? `${activeFlavor.name}${showPackaging ? ' — embalagem 250 g' : ' — morango liofilizado real por dentro'}`
+                    : showPackaging
+                      ? 'Linha completa Crocá com os 7 sabores em pacotes de 250 g'
+                      : 'Morangos inteiros liofilizados cobertos com chocolate Crocá — produto real por dentro'
                 }
                 className="w-full h-full object-cover transition-all duration-300"
               />
-              {selectedFlavorIdx === null ? (
-                <div className="absolute bottom-3 left-3 bg-black/80 text-white text-[11px] font-medium px-3 py-1.5 rounded-full backdrop-blur-sm">
-                  7 sabores oficiais · Pacotes selados de 250 g
-                </div>
-              ) : (
-                <button
-                  type="button"
-                  onClick={() => setSelectedFlavorIdx(null)}
-                  className="absolute bottom-3 left-3 bg-black/80 hover:bg-black text-white text-[11px] font-medium px-3 py-1.5 rounded-full transition-colors"
-                >
-                  Ver linha completa (7 sabores)
-                </button>
-              )}
               {activeFlavor.zeroSugarVegan && selectedFlavorIdx !== null && (
                 <span className="absolute top-3 left-3 bg-emerald-700 text-white text-[11px] font-semibold px-3 py-1 rounded-full">
                   Zero Açúcar & Vegano
                 </span>
               )}
+              <div className="absolute bottom-3 left-3 right-3 flex items-center justify-between gap-2">
+                <div className="inline-flex items-center p-1 bg-black/75 backdrop-blur-sm rounded-full">
+                  <button
+                    type="button"
+                    onClick={() => setShowPackaging(false)}
+                    className={`px-3 py-1 text-[11px] font-semibold rounded-full transition-colors cursor-pointer ${
+                      !showPackaging ? 'bg-white text-black' : 'text-white/85 hover:text-white'
+                    }`}
+                  >
+                    Produto real
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => setShowPackaging(true)}
+                    className={`px-3 py-1 text-[11px] font-semibold rounded-full transition-colors cursor-pointer ${
+                      showPackaging ? 'bg-white text-black' : 'text-white/85 hover:text-white'
+                    }`}
+                  >
+                    Embalagem 250 g
+                  </button>
+                </div>
+                {selectedFlavorIdx !== null && (
+                  <button
+                    type="button"
+                    onClick={() => {
+                      setSelectedFlavorIdx(null);
+                      setShowPackaging(false);
+                    }}
+                    className="bg-black/75 hover:bg-black text-white text-[11px] font-medium px-3 py-1.5 rounded-full transition-colors cursor-pointer"
+                  >
+                    Ver todos
+                  </button>
+                )}
+              </div>
             </div>
           </div>
 
@@ -123,8 +157,8 @@ export function HeroBanner() {
                     <button
                       key={flavor.id}
                       type="button"
-                      onClick={() => setSelectedFlavorIdx(idx)}
-                      className={`text-left px-3 py-2 rounded-lg border text-xs transition-all flex items-center gap-2 ${
+                      onClick={() => handleSelectFlavor(idx)}
+                      className={`text-left px-3 py-2 rounded-lg border text-xs transition-all flex items-center gap-2 cursor-pointer ${
                         isSelected
                           ? 'border-foreground bg-foreground text-background font-semibold shadow-sm'
                           : 'border-border bg-white text-foreground hover:border-foreground/50'
